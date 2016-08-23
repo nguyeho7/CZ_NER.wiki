@@ -4,18 +4,27 @@ A vital part of a NER system is a list of named entities. For example, a list of
 which can be downloaded using the wikipedia package
 
 `pip install wikipedia`
+
  `import wikipedia`
+
 `wikipedia.set_lang("cs")`
+
 `p = wikipedia.page("Seznam Křestních jmen")`
+
 `content = p.content().split('\n')`
+
 `f = open("output", "w")`
+
 `for line in content:`
+
     `if len(line) == 0:`
+
         `continue`
+
     `if line.startswit('=='):`
+
         `continue`
+
     `f.write(line)`
+
     `f.write('\n')`
-
-
-`
