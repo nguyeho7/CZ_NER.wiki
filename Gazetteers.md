@@ -27,7 +27,7 @@ It's in XML format, which requires a bit more work
     import xml.etree.ElementTree
     e = xml.etree.ElementTree.parse("adresy.xml").getroot()
     f = open('output.txt', 'w')    
-    for street in e.getiterator('ulice')
+    for street in e.getiterator('ulice'):
          f.write(street.get('nazev'))
          f.write('\n')
 We could possibly add city names as well?
