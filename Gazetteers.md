@@ -18,6 +18,8 @@ which can be downloaded using the wikipedia package
         f.write(line)
         f.write('\n')
 
+Note there are some useless lines added at the end.
 A list of czech addresses can be found on the czech Ministry of Interior website:
 http://aplikace.mvcr.cz/adresy/
+
 It's in XML format, which requires a bit more work
