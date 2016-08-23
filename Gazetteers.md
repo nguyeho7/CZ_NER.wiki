@@ -16,7 +16,6 @@ which can be downloaded using the wikipedia package
 `f = open("output", "w")`
 
 `for line in content:`
-
     `if len(line) == 0:`
 
         `continue`
