@@ -19,6 +19,5 @@ which can be downloaded using the wikipedia package
         f.write('\n')
 
 A list of czech addresses can be found on the czech Ministry of Interior website:
-
-    http://aplikace.mvcr.cz/adresy/
+http://aplikace.mvcr.cz/adresy/
 It's in XML format, which requires a bit more work
