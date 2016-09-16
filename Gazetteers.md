@@ -19,6 +19,7 @@ which can be downloaded using the wikipedia package
         f.write('\n')
 
 To add a new gazetteer as a feature function, look at src/common/feature_extractor.py
+
 1) Add a loading function that creates a set of words in the feature extractor:
 
     def _load_name_gzttr(self, filename):
