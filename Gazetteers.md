@@ -18,6 +18,7 @@ which can be downloaded using the wikipedia package
         f.write(line)
         f.write('\n')
 
+# Adding a custom gazetteer
 To add a new gazetteer as a feature function, look at src/common/feature_extractor.py
 
 1) Add a loading function that creates a set of words in the feature extractor:
@@ -39,6 +40,7 @@ To add a new gazetteer as a feature function, look at src/common/feature_extract
         return "name", flag
 
 Note it should contain an init flag if you load a file
+
 3) add the function name to the external_functs dictionary
 
     external_functs = {'addr_gzttr', 'name_gzttr', 'POS_curr', 'clusters_8'}
