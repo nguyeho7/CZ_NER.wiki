@@ -18,6 +18,23 @@ which can be downloaded using the wikipedia package
         f.write(line)
         f.write('\n')
 
+Note there are some useless lines added at the end.
+A list of czech addresses can be found on the czech Ministry of Interior website:
+http://aplikace.mvcr.cz/adresy/
+
+It's in XML format, which requires a bit more work
+
+    import xml.etree.ElementTree
+    e = xml.etree.ElementTree.parse("adresy.xml").getroot()
+    f = open('output.txt', 'w')    
+    for street in e.getiterator('ulice'):
+         f.write(street.get('nazev'))
+         f.write('\n')
+We could possibly add city names as well?
+
+Now we persons and organizations
+
+
 # Adding a custom gazetteer
 To add a new gazetteer as a feature function, look at src/common/feature_extractor.py
 
@@ -48,20 +65,3 @@ Note it should contain an init flag if you load a file
 Now, when you write the model.txt file, add the filename of the gazetteer after the function, it will load itself after the initialisation.
 
     gazett label to_lower name_gzttr czech_names
-
-
-Note there are some useless lines added at the end.
-A list of czech addresses can be found on the czech Ministry of Interior website:
-http://aplikace.mvcr.cz/adresy/
-
-It's in XML format, which requires a bit more work
-
-    import xml.etree.ElementTree
-    e = xml.etree.ElementTree.parse("adresy.xml").getroot()
-    f = open('output.txt', 'w')    
-    for street in e.getiterator('ulice'):
-         f.write(street.get('nazev'))
-         f.write('\n')
-We could possibly add city names as well?
-
-Now we persons and organizations
