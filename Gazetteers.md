@@ -33,7 +33,9 @@ It's in XML format, which requires a bit more work
          f.write('\n')
 We could possibly add city names as well?
 
-Now we persons and organizations
+For czech last names, the Ministry of Interior has a list at 
+http://www.mvcr.cz/clanek/cetnost-jmen-a-prijmeni-722752.aspx
+Sadly, it's saved in xls format so you would either have to open it in excel/calc and convert it to tsv/csv
 
 
 # Adding a custom gazetteer
